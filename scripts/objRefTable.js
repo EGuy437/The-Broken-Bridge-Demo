@@ -16,6 +16,7 @@ self.C3_GetObjectRefTable = function () {
 		C3.Behaviors.Fade,
 		C3.Behaviors.Tween,
 		C3.Behaviors.jumpthru,
+		C3.Behaviors.Rotate,
 		C3.Plugins.Mouse.Cnds.OnClick,
 		C3.Plugins.Sprite.Acts.SetPos,
 		C3.Plugins.Sprite.Exps.X,
@@ -78,7 +79,8 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.Sprite.Cnds.IsOverlapping,
 		C3.Plugins.TiledBg.Cnds.IsBoolInstanceVarSet,
 		C3.Behaviors.Sin.Acts.SetEnabled,
-		C3.Plugins.Audio.Cnds.OnEnded
+		C3.Plugins.Audio.Cnds.OnEnded,
+		C3.Plugins.Audio.Acts.PlayByName
 	];
 };
 self.C3_JsPropNameTable = [
@@ -157,6 +159,10 @@ self.C3_JsPropNameTable = [
 	{PortalBlue: 0},
 	{broken: 0},
 	{BreakingBrick: 0},
+	{BridgeBeam: 0},
+	{Rotate: 0},
+	{SimCore: 0},
+	{BridgeBeamPhase: 0},
 	{bombTime: 0},
 	{CurrentLevel: 0},
 	{isGameStarted: 0},
@@ -218,5 +224,8 @@ self.InstanceType = {
 	SimJenny: class extends self.ISpriteInstance {},
 	PortalOrange: class extends self.ISpriteInstance {},
 	PortalBlue: class extends self.ISpriteInstance {},
-	BreakingBrick: class extends self.ITiledBackgroundInstance {}
+	BreakingBrick: class extends self.ITiledBackgroundInstance {},
+	BridgeBeam: class extends self.ITiledBackgroundInstance {},
+	SimCore: class extends self.ISpriteInstance {},
+	BridgeBeamPhase: class extends self.ITiledBackgroundInstance {}
 }
