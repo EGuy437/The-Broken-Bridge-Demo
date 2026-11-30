@@ -4,6 +4,7 @@ Play the game at https://eguy437.github.io/The-Broken-Bridge-Demo/ and please le
 
 BUGS:
 - Level 5 sometimes spawns the player in the roof, softlocking the level.
+    > Temp Fix: Use B twice quickly to reset to the last checkpoint
 
 Currently Planned Features:
 - 4 more levels
